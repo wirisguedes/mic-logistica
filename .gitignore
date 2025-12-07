@@ -1,0 +1,43 @@
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+*.iml
+.idea/
+out/
+
+# VS Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+debug.log
+*.log
+
+# Lombok
+*.lombok
+
+# Kafka
+/kafka-logs/
+
+# Arquivos temporários
+*.tmp
+*.swp
+
+# Testes
+/test-output/
+
+# Outros
+*.bak
+*.old
+
+
